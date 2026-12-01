@@ -1,0 +1,29 @@
+name: Publish Evolve.Tool
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Package version to publish
+        required: true
+        default: 3.4.0-alpha1
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '9.0.x'
+
+      - name: Pack
+        run: dotnet pack src/Evolve.Tool -c Release -o dist -p:Version=${{ inputs.version }}
+
+      - name: Push
+        run: dotnet nuget push "dist/*.nupkg" --source https://nuget.pkg.github.com/emclient/index.json --api-key "${{ secrets.GITHUB_TOKEN }}"
