@@ -6,7 +6,7 @@ on:
       version:
         description: Package version to publish
         required: true
-        default: 3.4.0-alpha1
+        default: 3.4.0-alpha2
 
 permissions:
   contents: read
@@ -20,7 +20,9 @@ jobs:
 
       - uses: actions/setup-dotnet@v4
         with:
-          dotnet-version: '9.0.x'
+          dotnet-version: |
+            9.0.x
+            10.0.x
 
       - name: Pack
         run: dotnet pack src/Evolve.Tool -c Release -o dist -p:Version=${{ inputs.version }}

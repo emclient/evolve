@@ -19,11 +19,15 @@ Every time you build your project, it will automatically ensure that your databa
     <tags>evolve flyway sql database migration mysql sqlserver cassandra mariadb sqlite postgresql cockroachdb</tags>
     <dependencies>
       <group targetFramework="net9.0" />
+      <group targetFramework="net10.0" />
     </dependencies>
   </metadata>
   <files>
     <file src="bin\Release\net9.0\Evolve.dll" target="lib\net9.0" />
     <file src="bin\Release\net9.0\Evolve.pdb" target="lib\net9.0" />
     <file src="bin\Release\net9.0\Evolve.xml" target="lib\net9.0" />
+    <file src="bin\Release\net10.0\Evolve.dll" target="lib\net10.0" />
+    <file src="bin\Release\net10.0\Evolve.pdb" target="lib\net10.0" />
+    <file src="bin\Release\net10.0\Evolve.xml" target="lib\net10.0" />
   </files>
 </package>
