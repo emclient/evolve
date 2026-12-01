@@ -20,6 +20,7 @@ Every time you build your project, it will automatically ensure that your databa
     <dependencies>
       <group targetFramework="net9.0" />
       <group targetFramework="net10.0" />
+      <group targetFramework="net11.0" />
     </dependencies>
   </metadata>
   <files>
@@ -29,5 +30,8 @@ Every time you build your project, it will automatically ensure that your databa
     <file src="bin\Release\net10.0\Evolve.dll" target="lib\net10.0" />
     <file src="bin\Release\net10.0\Evolve.pdb" target="lib\net10.0" />
     <file src="bin\Release\net10.0\Evolve.xml" target="lib\net10.0" />
+    <file src="bin\Release\net11.0\Evolve.dll" target="lib\net11.0" />
+    <file src="bin\Release\net11.0\Evolve.pdb" target="lib\net11.0" />
+    <file src="bin\Release\net11.0\Evolve.xml" target="lib\net11.0" />
   </files>
 </package>

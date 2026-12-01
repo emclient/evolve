@@ -23,6 +23,7 @@ jobs:
           dotnet-version: |
             9.0.x
             10.0.x
+            11.0.x
 
       - name: Pack
         run: dotnet pack src/Evolve.Tool -c Release -o dist -p:Version=${{ inputs.version }}
